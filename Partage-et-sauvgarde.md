@@ -19,8 +19,11 @@ Bon ben...
 - 1
 
 [Facultatif
+
  Mettre :
+
  EffÉcran:Disp "FAIT !":Pause :EffÉcran
+
 ]
 
 ![Who2Save](https://user-images.githubusercontent.com/93646709/161310694-c5b4a164-97fa-465b-afc2-62ef294ec6b3.gif)
