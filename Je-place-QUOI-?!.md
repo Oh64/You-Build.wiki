@@ -2,7 +2,7 @@
 
 Dans ce jeu vous placer des X ,... Oui Des X Bon effectivement ce n'est pas la meilleur texture possible mais avec cela on comprend que...
 
-## IL NE FAUT PAS MARCHER DESSUS
+IL NE FAUT PAS MARCHER DESSUS
 
 Désoler je me suis un peu énerver...
 
